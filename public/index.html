@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management System</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; padding: 20px; }
+    h1 { text-align: center; color: #333; }
+    .container { background: white; max-width: 800px; margin: 0 auto; padding: 20px; border-radius: 10px; }
+    input, button { padding: 10px; margin: 5px; border: 1px solid #ccc; border-radius: 5px; }
+    button { cursor: pointer; background: #007bff; color: white; border: none; }
+    button:hover { background: #0056b3; }
+    table { width: 100%; margin-top: 15px; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+    th { background: #007bff; color: white; }
+  </style>
+</head>
+<body>
+  <h1>🎓 Student Management System</h1>
+  <div class="container">
+    <input type="text" id="studentId" placeholder="Student ID">
+    <input type="text" id="studentName" placeholder="Name">
+    <input type="email" id="studentEmail" placeholder="Email">
+    <input type="text" id="studentYear" placeholder="Year">
+    <button onclick="addOrUpdateStudent()">Save</button>
+    <table id="studentTable">
+      <thead>
+        <tr><th>ID</th><th>Name</th><th>Email</th><th>Year</th><th>Actions</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
